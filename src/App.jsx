@@ -18,7 +18,7 @@ export default function App() {
 }
 
 function Home() {
-  return <h1>Главная страница</h1>
+  return <h1>Главная страниц</h1>
 }
 
 function About() {
